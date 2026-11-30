@@ -70,18 +70,6 @@ Open-source, 100% client-side spreadsheet auditor. Upload a CSV or XLSX file and
 | Theming | next-themes |
 | Language | TypeScript |
 
-## Getting Started
-
-```bash
-npm install
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) to start auditing. A sample dataset is pre-loaded so you can explore the features immediately.
-
-### Upload Your Own Data
-
-Click the upload area in the top-right of the page and select a `.csv` or `.xlsx` file. The file is parsed entirely in your browser — no data is sent to any server.
 
 ## Project Structure
 
